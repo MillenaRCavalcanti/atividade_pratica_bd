@@ -1,0 +1,17 @@
+version: 2
+
+models:
+
+  - name: int_escolas_gestoras_pb
+    description: "Tabela intermediária com escolas e gestores da Paraíba"
+
+    columns:
+
+      - name: id_escola
+        description: "Chave da escola"
+
+      - name: dependencia_administrativa
+        description: "Tipo de dependência administrativa"
+
+      - name: total_gestoras
+        description: "Quantidade de gestoras"

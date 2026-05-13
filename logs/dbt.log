@@ -1,0 +1,532 @@
+[0m22:46:58.193284 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000018DAC8BCB90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000018DAC8BCA50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000018DAC8F9D90>]}
+
+
+============================== 22:46:58.225987 | adaf7efc-8adb-42be-b367-49cdb4490ca4 ==============================
+[0m22:46:58.225987 [info ] [MainThread]: Running with dbt=1.11.9
+[0m22:46:58.228845 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\Damaris\\.dbt', 'indirect_selection': 'eager', 'invocation_command': 'dbt debug', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'C:\\Users\\Damaris\\Desktop\\BD\\logs'}
+[0m22:46:58.354818 [info ] [MainThread]: dbt version: 1.11.9
+[0m22:46:58.356915 [info ] [MainThread]: python version: 3.11.9
+[0m22:46:58.358990 [info ] [MainThread]: python path: C:\Users\Damaris\Desktop\BD\pratica_dbt_duckdb-main\.venv\Scripts\python.exe
+[0m22:46:58.359500 [info ] [MainThread]: os info: Windows-10-10.0.26200-SP0
+[0m22:46:58.362970 [info ] [MainThread]: Using profiles dir at C:\Users\Damaris\.dbt
+[0m22:46:58.364362 [info ] [MainThread]: Using profiles.yml file at C:\Users\Damaris\.dbt\profiles.yml
+[0m22:46:58.366663 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\Damaris\Desktop\BD\dbt_project.yml
+[0m22:46:58.656432 [info ] [MainThread]: Configuration:
+[0m22:46:58.657745 [info ] [MainThread]:   profiles.yml file [[31mERROR not found[0m]
+[0m22:46:58.658752 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m22:46:58.659782 [info ] [MainThread]: Required dependencies:
+[0m22:46:58.662344 [debug] [MainThread]: Executing "git --help"
+[0m22:46:58.680161 [info ] [MainThread]:  - git [[31mERROR[0m]
+
+[0m22:46:58.682217 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m22:46:58.684458 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m22:46:58.686456 [info ] [MainThread]: dbt looked for a profiles.yml file in C:\Users\Damaris\.dbt\profiles.yml, but did
+not find one. For more information on configuring your profile, consult the
+documentation:
+
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m22:46:58.687512 [info ] [MainThread]: Error from git --help: Could not find command, ensure it is in the user's PATH and that the user has permissions to run it: "git"
+
+[0m22:46:58.692339 [debug] [MainThread]: Command `dbt debug` failed at 22:46:58.692339 after 0.76 seconds
+[0m22:46:58.694361 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000018DA493D410>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000018DA493D290>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000018DAC8BCB90>]}
+[0m22:46:58.695362 [debug] [MainThread]: Flushing usage events
+[0m22:47:01.429039 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m22:51:31.423437 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000016DB224E250>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000016DB3AAA610>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000016DB3AA9B50>]}
+
+
+============================== 22:51:31.496271 | 14bac4f1-15ac-4b19-9506-bc7539358dac ==============================
+[0m22:51:31.496271 [info ] [MainThread]: Running with dbt=1.11.9
+[0m22:51:31.498864 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\Damaris\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'invocation_command': 'dbt debug', 'use_colors': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'C:\\Users\\Damaris\\Desktop\\BD\\logs'}
+[0m22:51:31.608509 [info ] [MainThread]: dbt version: 1.11.9
+[0m22:51:31.610528 [info ] [MainThread]: python version: 3.11.9
+[0m22:51:31.613787 [info ] [MainThread]: python path: C:\Users\Damaris\Desktop\BD\pratica_dbt_duckdb-main\.venv\Scripts\python.exe
+[0m22:51:31.614836 [info ] [MainThread]: os info: Windows-10-10.0.26200-SP0
+[0m22:51:31.616874 [info ] [MainThread]: Using profiles dir at C:\Users\Damaris\.dbt
+[0m22:51:31.618385 [info ] [MainThread]: Using profiles.yml file at C:\Users\Damaris\.dbt\profiles.yml
+[0m22:51:31.620933 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\Damaris\Desktop\BD\dbt_project.yml
+[0m22:51:31.861155 [info ] [MainThread]: Configuration:
+[0m22:51:31.863182 [info ] [MainThread]:   profiles.yml file [[31mERROR not found[0m]
+[0m22:51:31.865303 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m22:51:31.866350 [info ] [MainThread]: Required dependencies:
+[0m22:51:31.868357 [debug] [MainThread]: Executing "git --help"
+[0m22:51:31.881889 [info ] [MainThread]:  - git [[31mERROR[0m]
+
+[0m22:51:31.883162 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m22:51:31.885278 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m22:51:31.886303 [info ] [MainThread]: dbt looked for a profiles.yml file in C:\Users\Damaris\.dbt\profiles.yml, but did
+not find one. For more information on configuring your profile, consult the
+documentation:
+
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m22:51:31.888543 [info ] [MainThread]: Error from git --help: Could not find command, ensure it is in the user's PATH and that the user has permissions to run it: "git"
+
+[0m22:51:31.892008 [debug] [MainThread]: Command `dbt debug` failed at 22:51:31.892008 after 0.98 seconds
+[0m22:51:31.893143 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000016DABACD0D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000016DB1671910>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000016DB19F6E10>]}
+[0m22:51:31.894251 [debug] [MainThread]: Flushing usage events
+[0m22:51:33.706071 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m22:56:58.222869 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002612263CB90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026124B50A50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026124B50990>]}
+
+
+============================== 22:56:58.229571 | 52c95e99-51d5-4879-b006-1c84d5fd00e3 ==============================
+[0m22:56:58.229571 [info ] [MainThread]: Running with dbt=1.11.9
+[0m22:56:58.231960 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\Damaris\\.dbt', 'use_colors': 'True', 'invocation_command': 'dbt debug', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'C:\\Users\\Damaris\\Desktop\\BD\\logs'}
+[0m22:56:58.265705 [info ] [MainThread]: dbt version: 1.11.9
+[0m22:56:58.266861 [info ] [MainThread]: python version: 3.11.9
+[0m22:56:58.267861 [info ] [MainThread]: python path: C:\Users\Damaris\Desktop\BD\pratica_dbt_duckdb-main\.venv\Scripts\python.exe
+[0m22:56:58.269241 [info ] [MainThread]: os info: Windows-10-10.0.26200-SP0
+[0m22:56:58.270729 [info ] [MainThread]: Using profiles dir at C:\Users\Damaris\.dbt
+[0m22:56:58.273574 [info ] [MainThread]: Using profiles.yml file at C:\Users\Damaris\.dbt\profiles.yml
+[0m22:56:58.274665 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\Damaris\Desktop\BD\dbt_project.yml
+[0m22:56:58.498634 [info ] [MainThread]: Configuration:
+[0m22:56:58.500143 [info ] [MainThread]:   profiles.yml file [[31mERROR not found[0m]
+[0m22:56:58.501439 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m22:56:58.503791 [info ] [MainThread]: Required dependencies:
+[0m22:56:58.503791 [debug] [MainThread]: Executing "git --help"
+[0m22:56:58.517264 [info ] [MainThread]:  - git [[31mERROR[0m]
+
+[0m22:56:58.518266 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m22:56:58.520911 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m22:56:58.522390 [info ] [MainThread]: dbt looked for a profiles.yml file in C:\Users\Damaris\.dbt\profiles.yml, but did
+not find one. For more information on configuring your profile, consult the
+documentation:
+
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m22:56:58.524538 [info ] [MainThread]: Error from git --help: Could not find command, ensure it is in the user's PATH and that the user has permissions to run it: "git"
+
+[0m22:56:58.528398 [debug] [MainThread]: Command `dbt debug` failed at 22:56:58.528398 after 0.63 seconds
+[0m22:56:58.529402 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002611CBECF90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026122761910>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026122AE6D10>]}
+[0m22:56:58.531887 [debug] [MainThread]: Flushing usage events
+[0m22:56:59.951379 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m23:00:08.973815 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EA300C7C10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EA3134D310>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EA3134CE50>]}
+
+
+============================== 23:00:08.980143 | dd42846f-68c7-4576-8bb3-975790692e5b ==============================
+[0m23:00:08.980143 [info ] [MainThread]: Running with dbt=1.11.9
+[0m23:00:08.981139 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\Damaris\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'use_colors': 'True', 'invocation_command': 'dbt debug', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'C:\\Users\\Damaris\\Desktop\\BD\\logs'}
+[0m23:00:09.017740 [info ] [MainThread]: dbt version: 1.11.9
+[0m23:00:09.018754 [info ] [MainThread]: python version: 3.11.9
+[0m23:00:09.020933 [info ] [MainThread]: python path: C:\Users\Damaris\Desktop\BD\pratica_dbt_duckdb-main\.venv\Scripts\python.exe
+[0m23:00:09.021982 [info ] [MainThread]: os info: Windows-10-10.0.26200-SP0
+[0m23:00:10.835610 [info ] [MainThread]: Using profiles dir at C:\Users\Damaris\.dbt
+[0m23:00:10.836961 [info ] [MainThread]: Using profiles.yml file at C:\Users\Damaris\.dbt\profiles.yml
+[0m23:00:10.837966 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\Damaris\Desktop\BD\dbt_project.yml
+[0m23:00:10.846792 [info ] [MainThread]: adapter type: duckdb
+[0m23:00:10.848299 [info ] [MainThread]: adapter version: 1.10.1
+[0m23:00:11.041787 [info ] [MainThread]: Configuration:
+[0m23:00:11.044050 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m23:00:11.045148 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m23:00:11.046153 [info ] [MainThread]: Required dependencies:
+[0m23:00:11.048687 [debug] [MainThread]: Executing "git --help"
+[0m23:00:11.065419 [info ] [MainThread]:  - git [[31mERROR[0m]
+
+[0m23:00:11.066500 [info ] [MainThread]: Connection:
+[0m23:00:11.068013 [info ] [MainThread]:   database: project_data
+[0m23:00:11.070061 [info ] [MainThread]:   schema: main
+[0m23:00:11.071202 [info ] [MainThread]:   path: project_data.duckdb
+[0m23:00:11.072210 [info ] [MainThread]:   config_options: None
+[0m23:00:11.073255 [info ] [MainThread]:   extensions: None
+[0m23:00:11.074392 [info ] [MainThread]:   settings: {}
+[0m23:00:11.075397 [info ] [MainThread]:   external_root: .
+[0m23:00:11.076472 [info ] [MainThread]:   use_credential_provider: None
+[0m23:00:11.079645 [info ] [MainThread]:   attach: None
+[0m23:00:11.080665 [info ] [MainThread]:   filesystems: None
+[0m23:00:11.081685 [info ] [MainThread]:   remote: None
+[0m23:00:11.082881 [info ] [MainThread]:   plugins: None
+[0m23:00:11.084040 [info ] [MainThread]:   disable_transactions: False
+[0m23:00:11.085046 [info ] [MainThread]: Registered adapter: duckdb=1.10.1
+[0m23:00:12.575624 [debug] [MainThread]: Acquiring new duckdb connection 'debug'
+[0m23:00:13.014539 [debug] [MainThread]: Using duckdb connection "debug"
+[0m23:00:13.015541 [debug] [MainThread]: On debug: select 1 as id
+[0m23:00:13.016558 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m23:00:13.082231 [debug] [MainThread]: SQL status: OK in 0.065 seconds
+[0m23:00:13.083235 [debug] [MainThread]: On debug: Close
+[0m23:00:13.084742 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m23:00:13.086215 [info ] [MainThread]: [31m1 check failed:[0m
+[0m23:00:13.087730 [info ] [MainThread]: Error from git --help: Could not find command, ensure it is in the user's PATH and that the user has permissions to run it: "git"
+
+[0m23:00:13.090104 [debug] [MainThread]: Command `dbt debug` failed at 23:00:13.090104 after 4.32 seconds
+[0m23:00:13.091124 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m23:00:13.092306 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EA31470450>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EA293ACF90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EA293AD2D0>]}
+[0m23:00:13.093321 [debug] [MainThread]: Flushing usage events
+[0m23:00:14.480160 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m23:00:40.831554 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000281CE7498D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000281CE7D9850>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000281CE7D82D0>]}
+
+
+============================== 23:00:40.837814 | 235ab7df-9f7f-46f1-90c5-e4763bac740c ==============================
+[0m23:00:40.837814 [info ] [MainThread]: Running with dbt=1.11.9
+[0m23:00:40.840838 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'False', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\Damaris\\.dbt', 'invocation_command': 'dbt run', 'use_colors': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'C:\\Users\\Damaris\\Desktop\\BD\\logs'}
+[0m23:00:41.738511 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '235ab7df-9f7f-46f1-90c5-e4763bac740c', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000281CE845FD0>]}
+[0m23:00:41.856913 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '235ab7df-9f7f-46f1-90c5-e4763bac740c', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000281C9E82950>]}
+[0m23:00:41.864166 [info ] [MainThread]: Registered adapter: duckdb=1.10.1
+[0m23:00:42.656909 [debug] [MainThread]: checksum: f8bb6a62265c70f2530bed05e52c2cee1c1844b101d398a67d5798350ab914c5, vars: {}, profile: , target: , version: 1.11.9
+[0m23:00:42.658418 [info ] [MainThread]: Unable to do partial parsing because saved manifest not found. Starting full parse.
+[0m23:00:42.660727 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'partial_parser', 'label': '235ab7df-9f7f-46f1-90c5-e4763bac740c', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000281CEB37150>]}
+[0m23:00:44.432120 [warn ] [MainThread]: [[33mWARNING[0m]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 3 unused configuration paths:
+- models.projeto_educacao.intermediate
+- models.projeto_educacao.staging
+- models.projeto_educacao.serving
+[0m23:00:44.439892 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '235ab7df-9f7f-46f1-90c5-e4763bac740c', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000281C95418D0>]}
+[0m23:00:44.528885 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\Damaris\Desktop\BD\target\manifest.json
+[0m23:00:44.541868 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\Damaris\Desktop\BD\target\semantic_manifest.json
+[0m23:00:44.757549 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '235ab7df-9f7f-46f1-90c5-e4763bac740c', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000281CC76E290>]}
+[0m23:00:44.760096 [info ] [MainThread]: Found 477 macros
+[0m23:00:44.762105 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '235ab7df-9f7f-46f1-90c5-e4763bac740c', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000281CA65E150>]}
+[0m23:00:44.765561 [warn ] [MainThread]: Nothing to do. Try checking your model configs and model specification args
+[0m23:00:44.768090 [debug] [MainThread]: Command end result
+[0m23:00:44.817877 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\Damaris\Desktop\BD\target\manifest.json
+[0m23:00:44.822765 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\Damaris\Desktop\BD\target\semantic_manifest.json
+[0m23:00:44.830209 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Users\Damaris\Desktop\BD\target\run_results.json
+[0m23:00:44.832834 [debug] [MainThread]: Command `dbt run` succeeded at 23:00:44.832834 after 4.22 seconds
+[0m23:00:44.833835 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000281C683D410>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000281C683CED0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000281C683D0D0>]}
+[0m23:00:44.834909 [debug] [MainThread]: Flushing usage events
+[0m23:00:46.190009 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m23:09:12.397926 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022016528A50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022016528D90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022016528550>]}
+
+
+============================== 23:09:12.405955 | 2ab5abf3-2ebe-4f83-a43e-0bc71dc60413 ==============================
+[0m23:09:12.405955 [info ] [MainThread]: Running with dbt=1.11.9
+[0m23:09:12.407463 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\Damaris\\.dbt', 'indirect_selection': 'eager', 'invocation_command': 'dbt debug', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'C:\\Users\\Damaris\\Desktop\\BD\\logs'}
+[0m23:09:12.450916 [info ] [MainThread]: dbt version: 1.11.9
+[0m23:09:12.451933 [info ] [MainThread]: python version: 3.11.9
+[0m23:09:12.453191 [info ] [MainThread]: python path: C:\Users\Damaris\Desktop\BD\pratica_dbt_duckdb-main\.venv\Scripts\python.exe
+[0m23:09:12.454466 [info ] [MainThread]: os info: Windows-10-10.0.26200-SP0
+[0m23:09:12.683783 [info ] [MainThread]: Using profiles dir at C:\Users\Damaris\.dbt
+[0m23:09:12.685858 [info ] [MainThread]: Using profiles.yml file at C:\Users\Damaris\.dbt\profiles.yml
+[0m23:09:12.687365 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\Damaris\Desktop\BD\dbt_project.yml
+[0m23:09:12.694121 [info ] [MainThread]: adapter type: duckdb
+[0m23:09:12.695125 [info ] [MainThread]: adapter version: 1.10.1
+[0m23:09:12.911272 [info ] [MainThread]: Configuration:
+[0m23:09:12.912280 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m23:09:12.914321 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m23:09:12.915321 [info ] [MainThread]: Required dependencies:
+[0m23:09:12.916830 [debug] [MainThread]: Executing "git --help"
+[0m23:09:12.934141 [info ] [MainThread]:  - git [[31mERROR[0m]
+
+[0m23:09:12.935466 [info ] [MainThread]: Connection:
+[0m23:09:12.936980 [info ] [MainThread]:   database: project_data
+[0m23:09:12.938241 [info ] [MainThread]:   schema: main
+[0m23:09:12.940267 [info ] [MainThread]:   path: project_data.duckdb
+[0m23:09:12.942638 [info ] [MainThread]:   config_options: None
+[0m23:09:12.943642 [info ] [MainThread]:   extensions: None
+[0m23:09:12.944737 [info ] [MainThread]:   settings: {}
+[0m23:09:12.945759 [info ] [MainThread]:   external_root: .
+[0m23:09:12.946765 [info ] [MainThread]:   use_credential_provider: None
+[0m23:09:12.947855 [info ] [MainThread]:   attach: None
+[0m23:09:12.949361 [info ] [MainThread]:   filesystems: None
+[0m23:09:12.950465 [info ] [MainThread]:   remote: None
+[0m23:09:12.951474 [info ] [MainThread]:   plugins: None
+[0m23:09:12.952842 [info ] [MainThread]:   disable_transactions: False
+[0m23:09:12.955323 [info ] [MainThread]: Registered adapter: duckdb=1.10.1
+[0m23:09:13.737112 [debug] [MainThread]: Acquiring new duckdb connection 'debug'
+[0m23:09:13.894517 [debug] [MainThread]: Using duckdb connection "debug"
+[0m23:09:13.895522 [debug] [MainThread]: On debug: select 1 as id
+[0m23:09:13.895522 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m23:09:13.928444 [debug] [MainThread]: SQL status: OK in 0.031 seconds
+[0m23:09:13.931444 [debug] [MainThread]: On debug: Close
+[0m23:09:13.932443 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m23:09:13.933728 [info ] [MainThread]: [31m1 check failed:[0m
+[0m23:09:13.935125 [info ] [MainThread]: Error from git --help: Could not find command, ensure it is in the user's PATH and that the user has permissions to run it: "git"
+
+[0m23:09:13.937163 [debug] [MainThread]: Command `dbt debug` failed at 23:09:13.937163 after 2.22 seconds
+[0m23:09:13.938392 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m23:09:13.940875 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022016D680D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022016BEAAD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022016D68850>]}
+[0m23:09:13.941874 [debug] [MainThread]: Flushing usage events
+[0m23:09:15.387279 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m23:09:26.322550 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B002DDABD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B002DD8BD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B002DDA850>]}
+
+
+============================== 23:09:26.329739 | e74cf202-a473-40cd-b272-8183df95eeb3 ==============================
+[0m23:09:26.329739 [info ] [MainThread]: Running with dbt=1.11.9
+[0m23:09:26.331297 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'empty': 'False', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\Damaris\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'use_colors': 'True', 'indirect_selection': 'eager', 'invocation_command': 'dbt run', 'use_experimental_parser': 'False', 'log_path': 'C:\\Users\\Damaris\\Desktop\\BD\\logs'}
+[0m23:09:26.841638 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'e74cf202-a473-40cd-b272-8183df95eeb3', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B002F092D0>]}
+[0m23:09:26.973290 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'e74cf202-a473-40cd-b272-8183df95eeb3', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B07E4911D0>]}
+[0m23:09:26.977837 [info ] [MainThread]: Registered adapter: duckdb=1.10.1
+[0m23:09:27.864625 [debug] [MainThread]: checksum: f8bb6a62265c70f2530bed05e52c2cee1c1844b101d398a67d5798350ab914c5, vars: {}, profile: , target: , version: 1.11.9
+[0m23:09:28.107097 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m23:09:28.108339 [debug] [MainThread]: Nothing changed, skipping partial parsing.
+[0m23:09:28.109356 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m23:09:28.111374 [warn ] [MainThread]: [[33mWARNING[0m]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 3 unused configuration paths:
+- models.projeto_educacao.intermediate
+- models.projeto_educacao.staging
+- models.projeto_educacao.serving
+[0m23:09:28.119483 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'e74cf202-a473-40cd-b272-8183df95eeb3', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B0034FE1D0>]}
+[0m23:09:28.277206 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\Damaris\Desktop\BD\target\manifest.json
+[0m23:09:28.282726 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\Damaris\Desktop\BD\target\semantic_manifest.json
+[0m23:09:28.303278 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'e74cf202-a473-40cd-b272-8183df95eeb3', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B0033C7650>]}
+[0m23:09:28.304543 [info ] [MainThread]: Found 477 macros
+[0m23:09:28.307495 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'e74cf202-a473-40cd-b272-8183df95eeb3', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B0033E1F10>]}
+[0m23:09:28.309996 [warn ] [MainThread]: Nothing to do. Try checking your model configs and model specification args
+[0m23:09:28.313077 [debug] [MainThread]: Command end result
+[0m23:09:28.366147 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\Damaris\Desktop\BD\target\manifest.json
+[0m23:09:28.372495 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\Damaris\Desktop\BD\target\semantic_manifest.json
+[0m23:09:28.377773 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Users\Damaris\Desktop\BD\target\run_results.json
+[0m23:09:28.382584 [debug] [MainThread]: Command `dbt run` succeeded at 23:09:28.382584 after 2.55 seconds
+[0m23:09:28.383585 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B07B4ADCD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B07AE9D410>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B07AE9CED0>]}
+[0m23:09:28.384841 [debug] [MainThread]: Flushing usage events
+[0m23:09:29.821792 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m23:10:12.042938 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B7023C98D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B702458350>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B7023C9D90>]}
+
+
+============================== 23:10:12.050004 | b421012a-7eef-4864-b25e-89ae6f2587d1 ==============================
+[0m23:10:12.050004 [info ] [MainThread]: Running with dbt=1.11.9
+[0m23:10:12.051365 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'False', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\Damaris\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'indirect_selection': 'eager', 'use_colors': 'True', 'invocation_command': 'dbt run', 'use_experimental_parser': 'False', 'log_path': 'C:\\Users\\Damaris\\Desktop\\BD\\logs'}
+[0m23:10:12.515781 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'b421012a-7eef-4864-b25e-89ae6f2587d1', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B702744290>]}
+[0m23:10:12.669188 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'b421012a-7eef-4864-b25e-89ae6f2587d1', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B77DA41AD0>]}
+[0m23:10:12.674188 [info ] [MainThread]: Registered adapter: duckdb=1.10.1
+[0m23:10:13.451114 [debug] [MainThread]: checksum: f8bb6a62265c70f2530bed05e52c2cee1c1844b101d398a67d5798350ab914c5, vars: {}, profile: , target: , version: 1.11.9
+[0m23:10:13.634959 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m23:10:13.637060 [debug] [MainThread]: Nothing changed, skipping partial parsing.
+[0m23:10:13.638121 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m23:10:13.639262 [warn ] [MainThread]: [[33mWARNING[0m]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 3 unused configuration paths:
+- models.projeto_educacao.intermediate
+- models.projeto_educacao.staging
+- models.projeto_educacao.serving
+[0m23:10:13.648241 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'b421012a-7eef-4864-b25e-89ae6f2587d1', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B702A5C7D0>]}
+[0m23:10:13.812189 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\Damaris\Desktop\BD\target\manifest.json
+[0m23:10:13.816696 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\Damaris\Desktop\BD\target\semantic_manifest.json
+[0m23:10:13.839380 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'b421012a-7eef-4864-b25e-89ae6f2587d1', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B7029B65D0>]}
+[0m23:10:13.840464 [info ] [MainThread]: Found 477 macros
+[0m23:10:13.842505 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'b421012a-7eef-4864-b25e-89ae6f2587d1', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B7029D19D0>]}
+[0m23:10:13.845993 [warn ] [MainThread]: Nothing to do. Try checking your model configs and model specification args
+[0m23:10:13.850016 [debug] [MainThread]: Command end result
+[0m23:10:13.896086 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\Damaris\Desktop\BD\target\manifest.json
+[0m23:10:13.901105 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\Damaris\Desktop\BD\target\semantic_manifest.json
+[0m23:10:13.906961 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Users\Damaris\Desktop\BD\target\run_results.json
+[0m23:10:13.908996 [debug] [MainThread]: Command `dbt run` succeeded at 23:10:13.908996 after 2.42 seconds
+[0m23:10:13.911013 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B77A3CD410>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B77A3CCED0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B77A3CCF90>]}
+[0m23:10:13.912061 [debug] [MainThread]: Flushing usage events
+[0m23:10:15.231526 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m23:31:11.064182 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026CF4E18DD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026CF3AED2D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026CF4E19BD0>]}
+
+
+============================== 23:31:11.273009 | b0d05d55-11a6-413e-9a0b-316c6d00772a ==============================
+[0m23:31:11.273009 [info ] [MainThread]: Running with dbt=1.11.9
+[0m23:31:11.275067 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'False', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\Damaris\\.dbt', 'invocation_command': 'dbt run', 'use_colors': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'C:\\Users\\Damaris\\Desktop\\BD\\logs'}
+[0m23:31:19.552371 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'b0d05d55-11a6-413e-9a0b-316c6d00772a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026CF07F0450>]}
+[0m23:31:19.668744 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'b0d05d55-11a6-413e-9a0b-316c6d00772a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026CF0552310>]}
+[0m23:31:19.835105 [info ] [MainThread]: Registered adapter: duckdb=1.10.1
+[0m23:31:22.318718 [debug] [MainThread]: checksum: f8bb6a62265c70f2530bed05e52c2cee1c1844b101d398a67d5798350ab914c5, vars: {}, profile: , target: , version: 1.11.9
+[0m23:31:22.872374 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m23:31:22.873379 [debug] [MainThread]: Nothing changed, skipping partial parsing.
+[0m23:31:22.874889 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m23:31:22.875911 [warn ] [MainThread]: [[33mWARNING[0m]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 3 unused configuration paths:
+- models.projeto_educacao.serving
+- models.projeto_educacao.staging
+- models.projeto_educacao.intermediate
+[0m23:31:22.887090 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'b0d05d55-11a6-413e-9a0b-316c6d00772a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026CF54F0710>]}
+[0m23:31:23.085888 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\Damaris\Desktop\BD\target\manifest.json
+[0m23:31:23.123333 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\Damaris\Desktop\BD\target\semantic_manifest.json
+[0m23:31:23.268335 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'b0d05d55-11a6-413e-9a0b-316c6d00772a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026CF5403810>]}
+[0m23:31:23.269716 [info ] [MainThread]: Found 477 macros
+[0m23:31:23.271781 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'b0d05d55-11a6-413e-9a0b-316c6d00772a', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026CF54093D0>]}
+[0m23:31:23.275326 [warn ] [MainThread]: Nothing to do. Try checking your model configs and model specification args
+[0m23:31:23.279773 [debug] [MainThread]: Command end result
+[0m23:31:23.324212 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\Damaris\Desktop\BD\target\manifest.json
+[0m23:31:23.330042 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\Damaris\Desktop\BD\target\semantic_manifest.json
+[0m23:31:23.337030 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Users\Damaris\Desktop\BD\target\run_results.json
+[0m23:31:23.339798 [debug] [MainThread]: Command `dbt run` succeeded at 23:31:23.339798 after 12.69 seconds
+[0m23:31:23.340799 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026CED03D4D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026CED03CF90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026CED03D190>]}
+[0m23:31:23.342010 [debug] [MainThread]: Flushing usage events
+[0m23:31:25.215072 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m23:32:46.309445 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FBCDC0D9D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FBCDC0C190>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FBCDC0D050>]}
+
+
+============================== 23:32:46.316381 | cba94658-807d-4a59-a2f9-387ea064b0af ==============================
+[0m23:32:46.316381 [info ] [MainThread]: Running with dbt=1.11.9
+[0m23:32:46.319838 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\Damaris\\.dbt', 'use_colors': 'True', 'invocation_command': 'dbt test', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'C:\\Users\\Damaris\\Desktop\\BD\\logs'}
+[0m23:32:46.844015 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'cba94658-807d-4a59-a2f9-387ea064b0af', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FBCDBD8890>]}
+[0m23:32:46.975047 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'cba94658-807d-4a59-a2f9-387ea064b0af', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FBC92B2990>]}
+[0m23:32:46.981078 [info ] [MainThread]: Registered adapter: duckdb=1.10.1
+[0m23:32:47.788408 [debug] [MainThread]: checksum: f8bb6a62265c70f2530bed05e52c2cee1c1844b101d398a67d5798350ab914c5, vars: {}, profile: , target: , version: 1.11.9
+[0m23:32:47.965869 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m23:32:47.967877 [debug] [MainThread]: Nothing changed, skipping partial parsing.
+[0m23:32:47.968894 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m23:32:47.969903 [warn ] [MainThread]: [[33mWARNING[0m]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 3 unused configuration paths:
+- models.projeto_educacao.staging
+- models.projeto_educacao.intermediate
+- models.projeto_educacao.serving
+[0m23:32:47.981436 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'cba94658-807d-4a59-a2f9-387ea064b0af', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FBCDEDFB10>]}
+[0m23:32:48.135929 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\Damaris\Desktop\BD\target\manifest.json
+[0m23:32:48.142437 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\Damaris\Desktop\BD\target\semantic_manifest.json
+[0m23:32:48.241978 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'cba94658-807d-4a59-a2f9-387ea064b0af', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FBCDE23B90>]}
+[0m23:32:48.243219 [info ] [MainThread]: Found 477 macros
+[0m23:32:48.244732 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'cba94658-807d-4a59-a2f9-387ea064b0af', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FBCDE85910>]}
+[0m23:32:48.247813 [warn ] [MainThread]: Nothing to do. Try checking your model configs and model specification args
+[0m23:32:48.251924 [debug] [MainThread]: Command end result
+[0m23:32:48.327236 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\Damaris\Desktop\BD\target\manifest.json
+[0m23:32:48.333482 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\Damaris\Desktop\BD\target\semantic_manifest.json
+[0m23:32:48.340973 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Users\Damaris\Desktop\BD\target\run_results.json
+[0m23:32:48.343061 [debug] [MainThread]: Command `dbt test` succeeded at 23:32:48.343061 after 2.35 seconds
+[0m23:32:48.344062 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FBC5D3D050>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FBC5D3CF90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001FBC5D3D4D0>]}
+[0m23:32:48.345577 [debug] [MainThread]: Flushing usage events
+[0m23:32:49.852101 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m23:44:55.458481 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B958619590>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B9573D56D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B958611E50>]}
+
+
+============================== 23:44:55.742728 | 4eacbfc3-9f76-4127-966f-1664e66b2a0f ==============================
+[0m23:44:55.742728 [info ] [MainThread]: Running with dbt=1.11.9
+[0m23:44:55.745917 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'False', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\Damaris\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'indirect_selection': 'eager', 'invocation_command': 'dbt run', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'C:\\Users\\Damaris\\Desktop\\BD\\logs'}
+[0m23:45:06.438425 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '4eacbfc3-9f76-4127-966f-1664e66b2a0f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B9586F1CD0>]}
+[0m23:45:06.615936 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '4eacbfc3-9f76-4127-966f-1664e66b2a0f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B953D613D0>]}
+[0m23:45:06.654877 [info ] [MainThread]: Registered adapter: duckdb=1.10.1
+[0m23:45:08.038556 [debug] [MainThread]: checksum: f8bb6a62265c70f2530bed05e52c2cee1c1844b101d398a67d5798350ab914c5, vars: {}, profile: , target: , version: 1.11.9
+[0m23:45:08.317295 [info ] [MainThread]: Unable to do partial parsing because a project dependency has been added
+[0m23:45:08.318371 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'partial_parser', 'label': '4eacbfc3-9f76-4127-966f-1664e66b2a0f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B956641610>]}
+[0m23:45:11.956756 [warn ] [MainThread]: [[33mWARNING[0m]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 3 unused configuration paths:
+- models.pratica_dbt_duckdb.intermediate
+- models.pratica_dbt_duckdb.staging
+- models.pratica_dbt_duckdb.serving
+[0m23:45:11.965991 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '4eacbfc3-9f76-4127-966f-1664e66b2a0f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B958996F10>]}
+[0m23:45:12.158223 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\Damaris\Desktop\BD\target\manifest.json
+[0m23:45:12.221288 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\Damaris\Desktop\BD\target\semantic_manifest.json
+[0m23:45:12.633114 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '4eacbfc3-9f76-4127-966f-1664e66b2a0f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B958DA79D0>]}
+[0m23:45:12.634618 [info ] [MainThread]: Found 477 macros
+[0m23:45:12.637892 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '4eacbfc3-9f76-4127-966f-1664e66b2a0f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B958D75890>]}
+[0m23:45:12.640236 [warn ] [MainThread]: Nothing to do. Try checking your model configs and model specification args
+[0m23:45:12.642294 [debug] [MainThread]: Command end result
+[0m23:45:12.762576 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\Damaris\Desktop\BD\target\manifest.json
+[0m23:45:12.769307 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\Damaris\Desktop\BD\target\semantic_manifest.json
+[0m23:45:12.777210 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Users\Damaris\Desktop\BD\target\run_results.json
+[0m23:45:12.780256 [debug] [MainThread]: Command `dbt run` succeeded at 23:45:12.780256 after 18.48 seconds
+[0m23:45:12.781257 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B95086D050>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B95086CF90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B95086D4D0>]}
+[0m23:45:12.782256 [debug] [MainThread]: Flushing usage events
+[0m23:45:16.460798 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m23:45:42.571399 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001BA0CF38ED0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001BA0CF38190>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001BA0CF38D50>]}
+
+
+============================== 23:45:42.578933 | 9c34d047-4013-4fa6-ade2-55fe61a39907 ==============================
+[0m23:45:42.578933 [info ] [MainThread]: Running with dbt=1.11.9
+[0m23:45:42.581040 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\Damaris\\.dbt', 'use_colors': 'True', 'invocation_command': 'dbt clean', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'C:\\Users\\Damaris\\Desktop\\BD\\logs'}
+[0m23:45:43.760509 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '9c34d047-4013-4fa6-ade2-55fe61a39907', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001BA0D0532D0>]}
+[0m23:45:43.862105 [debug] [MainThread]: Command `dbt clean` succeeded at 23:45:43.862105 after 1.48 seconds
+[0m23:45:43.863615 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001BA0CF81550>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001BA050FD490>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001BA050FD0D0>]}
+[0m23:45:43.864641 [debug] [MainThread]: Flushing usage events
+[0m23:45:45.377245 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m23:45:55.471234 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000014555EF3190>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000014555EF1E90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000014555EF2D50>]}
+
+
+============================== 23:45:55.479272 | cb399be3-40b0-4249-8b2e-c4ac33002501 ==============================
+[0m23:45:55.479272 [info ] [MainThread]: Running with dbt=1.11.9
+[0m23:45:55.480986 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'empty': 'False', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\Damaris\\.dbt', 'indirect_selection': 'eager', 'invocation_command': 'dbt run', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'C:\\Users\\Damaris\\Desktop\\BD\\logs'}
+[0m23:45:56.389950 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'cb399be3-40b0-4249-8b2e-c4ac33002501', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001455472D0D0>]}
+[0m23:45:56.734046 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'cb399be3-40b0-4249-8b2e-c4ac33002501', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000014551652D90>]}
+[0m23:45:56.750146 [info ] [MainThread]: Registered adapter: duckdb=1.10.1
+[0m23:45:58.721921 [debug] [MainThread]: checksum: f8bb6a62265c70f2530bed05e52c2cee1c1844b101d398a67d5798350ab914c5, vars: {}, profile: , target: , version: 1.11.9
+[0m23:45:59.172778 [info ] [MainThread]: Unable to do partial parsing because saved manifest not found. Starting full parse.
+[0m23:45:59.175257 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'partial_parser', 'label': 'cb399be3-40b0-4249-8b2e-c4ac33002501', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000145562D5110>]}
+[0m23:46:02.027392 [warn ] [MainThread]: [[33mWARNING[0m]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 3 unused configuration paths:
+- models.pratica_dbt_duckdb.intermediate
+- models.pratica_dbt_duckdb.staging
+- models.pratica_dbt_duckdb.serving
+[0m23:46:02.038273 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'cb399be3-40b0-4249-8b2e-c4ac33002501', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001455658B650>]}
+[0m23:46:02.172302 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\Damaris\Desktop\BD\target\manifest.json
+[0m23:46:02.210355 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\Damaris\Desktop\BD\target\semantic_manifest.json
+[0m23:46:02.241162 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'cb399be3-40b0-4249-8b2e-c4ac33002501', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000145546F5D50>]}
+[0m23:46:02.242308 [info ] [MainThread]: Found 477 macros
+[0m23:46:02.244880 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'cb399be3-40b0-4249-8b2e-c4ac33002501', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000145565415D0>]}
+[0m23:46:02.249551 [warn ] [MainThread]: Nothing to do. Try checking your model configs and model specification args
+[0m23:46:02.252671 [debug] [MainThread]: Command end result
+[0m23:46:02.348841 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\Damaris\Desktop\BD\target\manifest.json
+[0m23:46:02.357190 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\Damaris\Desktop\BD\target\semantic_manifest.json
+[0m23:46:02.495064 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Users\Damaris\Desktop\BD\target\run_results.json
+[0m23:46:02.499194 [debug] [MainThread]: Command `dbt run` succeeded at 23:46:02.499194 after 7.30 seconds
+[0m23:46:02.500249 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001454E10D4D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001454E10CF90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001454E10D190>]}
+[0m23:46:02.502463 [debug] [MainThread]: Flushing usage events
+[0m23:46:04.439648 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m23:48:43.092098 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000018BE1ECA610>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000018BE1EC2550>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000018BE1EC2190>]}
+
+
+============================== 23:48:43.098891 | 58ecc369-4af8-4218-97aa-9002d31ab9e4 ==============================
+[0m23:48:43.098891 [info ] [MainThread]: Running with dbt=1.11.9
+[0m23:48:43.101038 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\Damaris\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'indirect_selection': 'eager', 'invocation_command': 'dbt ls', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'C:\\Users\\Damaris\\Desktop\\BD\\logs'}
+[0m23:48:43.711067 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '58ecc369-4af8-4218-97aa-9002d31ab9e4', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000018BE1F4E350>]}
+[0m23:48:43.978527 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '58ecc369-4af8-4218-97aa-9002d31ab9e4', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000018BDD612B10>]}
+[0m23:48:43.983372 [info ] [MainThread]: Registered adapter: duckdb=1.10.1
+[0m23:48:44.774497 [debug] [MainThread]: checksum: f8bb6a62265c70f2530bed05e52c2cee1c1844b101d398a67d5798350ab914c5, vars: {}, profile: , target: , version: 1.11.9
+[0m23:48:44.998820 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m23:48:44.998820 [debug] [MainThread]: Nothing changed, skipping partial parsing.
+[0m23:48:45.000263 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m23:48:45.002414 [warn ] [MainThread]: [[33mWARNING[0m]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 3 unused configuration paths:
+- models.pratica_dbt_duckdb.intermediate
+- models.pratica_dbt_duckdb.staging
+- models.pratica_dbt_duckdb.serving
+[0m23:48:45.011250 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '58ecc369-4af8-4218-97aa-9002d31ab9e4', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000018BE256F110>]}
+[0m23:48:46.389033 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\Damaris\Desktop\BD\target\manifest.json
+[0m23:48:46.394539 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\Damaris\Desktop\BD\target\semantic_manifest.json
+[0m23:48:46.473737 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '58ecc369-4af8-4218-97aa-9002d31ab9e4', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000018BE25603D0>]}
+[0m23:48:46.475964 [info ] [MainThread]: Found 477 macros
+[0m23:48:46.478193 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '58ecc369-4af8-4218-97aa-9002d31ab9e4', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000018BE2444C10>]}
+[0m23:48:46.479451 [warn ] [MainThread]: No nodes selected!
+[0m23:48:46.482535 [debug] [MainThread]: Command `dbt ls` succeeded at 23:48:46.482535 after 3.88 seconds
+[0m23:48:46.483532 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000018BE2446310>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000018BE2444A10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000018BE25601D0>]}
+[0m23:48:46.486017 [debug] [MainThread]: Flushing usage events
+[0m23:48:48.207989 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m23:50:58.441147 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000169F50282D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000169F37B5CD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000169F5028090>]}
+
+
+============================== 23:50:58.447868 | 87ac83ac-da47-4f48-9be3-71293e78a1bd ==============================
+[0m23:50:58.447868 [info ] [MainThread]: Running with dbt=1.11.9
+[0m23:50:58.449967 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\Damaris\\.dbt', 'indirect_selection': 'eager', 'invocation_command': 'dbt debug', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'C:\\Users\\Damaris\\Desktop\\BD\\logs'}
+[0m23:50:58.531063 [info ] [MainThread]: dbt version: 1.11.9
+[0m23:50:58.532127 [info ] [MainThread]: python version: 3.11.9
+[0m23:50:58.533635 [info ] [MainThread]: python path: C:\Users\Damaris\Desktop\BD\pratica_dbt_duckdb-main\.venv\Scripts\python.exe
+[0m23:50:58.535693 [info ] [MainThread]: os info: Windows-10-10.0.26200-SP0
+[0m23:50:58.761942 [info ] [MainThread]: Using profiles dir at C:\Users\Damaris\.dbt
+[0m23:50:58.764492 [info ] [MainThread]: Using profiles.yml file at C:\Users\Damaris\.dbt\profiles.yml
+[0m23:50:58.766740 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\Damaris\Desktop\BD\dbt_project.yml
+[0m23:50:58.771498 [info ] [MainThread]: adapter type: duckdb
+[0m23:50:58.773329 [info ] [MainThread]: adapter version: 1.10.1
+[0m23:50:58.965169 [info ] [MainThread]: Configuration:
+[0m23:50:58.967214 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m23:50:58.968715 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m23:50:58.968715 [info ] [MainThread]: Required dependencies:
+[0m23:50:58.971055 [debug] [MainThread]: Executing "git --help"
+[0m23:50:59.461450 [info ] [MainThread]:  - git [[31mERROR[0m]
+
+[0m23:50:59.463492 [info ] [MainThread]: Connection:
+[0m23:50:59.464704 [info ] [MainThread]:   database: project_data
+[0m23:50:59.466744 [info ] [MainThread]:   schema: main
+[0m23:50:59.467858 [info ] [MainThread]:   path: project_data.duckdb
+[0m23:50:59.470239 [info ] [MainThread]:   config_options: None
+[0m23:50:59.472457 [info ] [MainThread]:   extensions: None
+[0m23:50:59.473977 [info ] [MainThread]:   settings: {}
+[0m23:50:59.476405 [info ] [MainThread]:   external_root: .
+[0m23:50:59.478783 [info ] [MainThread]:   use_credential_provider: None
+[0m23:50:59.479796 [info ] [MainThread]:   attach: None
+[0m23:50:59.482017 [info ] [MainThread]:   filesystems: None
+[0m23:50:59.521717 [info ] [MainThread]:   remote: None
+[0m23:50:59.521717 [info ] [MainThread]:   plugins: None
+[0m23:50:59.524253 [info ] [MainThread]:   disable_transactions: False
+[0m23:50:59.526315 [info ] [MainThread]: Registered adapter: duckdb=1.10.1
+[0m23:51:00.588452 [debug] [MainThread]: Acquiring new duckdb connection 'debug'
+[0m23:51:04.764215 [debug] [MainThread]: Using duckdb connection "debug"
+[0m23:51:04.766350 [debug] [MainThread]: On debug: select 1 as id
+[0m23:51:04.767456 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m23:51:06.548828 [debug] [MainThread]: SQL status: OK in 1.782 seconds
+[0m23:51:06.551974 [debug] [MainThread]: On debug: Close
+[0m23:51:06.553483 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m23:51:06.554513 [info ] [MainThread]: [31m1 check failed:[0m
+[0m23:51:06.556987 [info ] [MainThread]: Error from git --help: Could not find command, ensure it is in the user's PATH and that the user has permissions to run it: "git"
+
+[0m23:51:06.560135 [debug] [MainThread]: Command `dbt debug` failed at 23:51:06.560135 after 8.52 seconds
+[0m23:51:06.561137 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m23:51:06.563148 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000169F5164B90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000169ED26D190>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000169ED26D350>]}
+[0m23:51:06.563658 [debug] [MainThread]: Flushing usage events
+[0m23:51:07.933158 [debug] [MainThread]: An error was encountered while trying to flush usage events

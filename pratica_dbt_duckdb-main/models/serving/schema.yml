@@ -1,0 +1,14 @@
+version: 2
+
+models:
+
+  - name: srv_gestoras_pb_dependencia
+    description: "Tabela analítica para comparar participação feminina na gestão escolar"
+
+    columns:
+
+      - name: dependencia_administrativa
+        description: "Dependência administrativa"
+
+      - name: percentual_feminino
+        description: "Percentual de mulheres gestoras"

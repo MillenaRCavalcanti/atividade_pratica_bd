@@ -1,0 +1,34 @@
+version: 2
+
+models:
+
+  - name: stg_ied_escolas
+    description: "Tabela staging das escolas do Censo Escolar 2025"
+
+    columns:
+
+      - name: id_escola
+        description: "Identificador único da escola"
+        tests:
+          - not_null
+          - unique
+
+      - name: uf
+        description: "Sigla da unidade federativa"
+
+      - name: dependencia_administrativa
+        description: "Dependência administrativa da escola"
+
+  - name: stg_gestores
+    description: "Tabela staging dos gestores escolares"
+
+    columns:
+
+      - name: id_escola
+        description: "Identificador da escola"
+
+      - name: total_gestoras
+        description: "Quantidade de gestoras femininas"
+
+      - name: total_gestores_homens
+        description: "Quantidade de gestores masculinos"
